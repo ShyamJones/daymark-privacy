@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; }
+body { font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; color: CanvasText; background: Canvas; }
+h1 { font-size: 28px; margin-bottom: 4px; }
+p.lead { color: GrayText; margin-top: 0; }
+a { color: #007aff; }
